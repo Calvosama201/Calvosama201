@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Julián 👋
 
-<!--
-**Calvosama201/Calvosama201** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador web frontend y estudiante de Ingeniería de Sistemas.
+Bogotá, Colombia 🇨🇴
 
-Here are some ideas to get you started:
+## 🌐 Portafolio
+[portafolio-2600.vercel.app](https://portafolio-2600.vercel.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+HTML · CSS · JavaScript
+
+## 📫 Contacto
+juliandavidgaleanomontoya94@gmail.com
